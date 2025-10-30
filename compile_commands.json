@@ -1,0 +1,26 @@
+[
+{
+  "directory": "/home/hm/Desktop/task_module/out/build/first/src",
+  "command": "clang  -I/home/hm/Desktop/task_module/src -g -std=c99 -Wall -Wextra -Wconversion -Wstrict-prototypes -Wnewline-eof -ffunction-sections -fdata-sections -O0 -o CMakeFiles/task_module.dir/task.c.o -c /home/hm/Desktop/task_module/src/task.c",
+  "file": "/home/hm/Desktop/task_module/src/task.c",
+  "output": "src/CMakeFiles/task_module.dir/task.c.o"
+},
+{
+  "directory": "/home/hm/Desktop/task_module/out/build/first/src",
+  "command": "clang  -I/home/hm/Desktop/task_module/src -g -std=c99 -Wall -Wextra -Wconversion -Wstrict-prototypes -Wnewline-eof -ffunction-sections -fdata-sections -O0 -o CMakeFiles/task_module.dir/task_port.c.o -c /home/hm/Desktop/task_module/src/task_port.c",
+  "file": "/home/hm/Desktop/task_module/src/task_port.c",
+  "output": "src/CMakeFiles/task_module.dir/task_port.c.o"
+},
+{
+  "directory": "/home/hm/Desktop/task_module/out/build/first/test",
+  "command": "clang  -I/home/hm/Desktop/task_module/src -g -o CMakeFiles/main.dir/main.c.o -c /home/hm/Desktop/task_module/test/main.c",
+  "file": "/home/hm/Desktop/task_module/test/main.c",
+  "output": "test/CMakeFiles/main.dir/main.c.o"
+},
+{
+  "directory": "/home/hm/Desktop/task_module/out/build/first/test",
+  "command": "clang  -I/home/hm/Desktop/task_module/src -g -o CMakeFiles/main.dir/task_port_linux.c.o -c /home/hm/Desktop/task_module/test/task_port_linux.c",
+  "file": "/home/hm/Desktop/task_module/test/task_port_linux.c",
+  "output": "test/CMakeFiles/main.dir/task_port_linux.c.o"
+}
+]
